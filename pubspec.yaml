@@ -1,0 +1,13 @@
+name: telegram_sender
+description: A simple Dart package to send messages via the Telegram Bot API.
+version: 1.0.0
+repository: https://github.com/Code-Remote/telegram_sender
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  http: ^1.2.0
+
+dev_dependencies:
+  test: ^1.25.0
